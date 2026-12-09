@@ -28,7 +28,30 @@ namespace NetCoreFundamentos
             int op5 = dia + (mes * 2) + anyo + op1 + op2 - op3 + op4 + 2;
             int op6 = op5 / 7;
             int resultado = op5 - (op6 * 7);
-
+            string diaSemana = "";
+            if (resultado == 0)
+            {
+                diaSemana = "SABADO";
+            }else if (resultado == 1)
+            {
+                diaSemana = "DOMINGO";
+            }else if (resultado == 2)
+            {
+                diaSemana = "LUNES";
+            }else if (resultado == 3)
+            {
+                diaSemana = "MARTES";
+            }else if (resultado == 4)
+            {
+                diaSemana = "MIERCOLES";
+            }else if (resultado == 5)
+            {
+                diaSemana = "JUEVES";
+            }else if (resultado == 6)
+            {
+                diaSemana = "VIERNES";
+            }
+            return diaSemana;
         }
     }
 }
