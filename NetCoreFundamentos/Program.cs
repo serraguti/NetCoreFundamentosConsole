@@ -1,19 +1,45 @@
 ﻿using NetCoreFundamentos;
+using TextCopy;
+using LibreriasNetCore;
 
 Console.WriteLine("Hello, Worldooooo!");
+Persona persona = new Persona();
+persona.Nombre = "Alumno";
+persona.Apellidos = "Net Core";
+persona.Edad = 26;
+persona.Genero = TipoGenero.Mujer;
+persona.Nacionalidad = Paises.Francia;
+persona.Genero = (TipoGenero)1;
+Console.WriteLine(persona.GetNombreCompleto());
+
+Console.WriteLine("Nombre: " + persona.Nombre);
+Console.WriteLine("Apellidos: " + persona.Apellidos);
+Console.WriteLine("Edad: " + persona.Edad);
+Console.WriteLine("Género: " + persona.Genero);
+//Console.WriteLine("Introduzca un texto: ");
+////string texto = Console.ReadLine();
+//string texto = ClipboardService.GetText();
+//string resultado = Class04ReverseString.ReverseString(texto);
+//Console.WriteLine(resultado);
+//Console.WriteLine(resultado);
+//string resultado = Class04ReverseString.ReverseStringBuilder(texto);
+//Console.WriteLine(resultado);
 //TENEMOS TIPOS DE DATOS Y TODO SON CLASES
 //UNA CLASE ESTA COMPUESTA POR PROPIEDADES Y METODOS.
 //TENEMOS POO
 //TIPOS DE DATO
-Console.WriteLine("Inicio de programa");
-Console.WriteLine("Introduzca día: ");
-int dia = int.Parse(Console.ReadLine());
-Console.WriteLine("Introduzca mes: ");
-int mes = int.Parse(Console.ReadLine());
-Console.WriteLine("Introduzca año: ");
-int anyo = int.Parse(Console.ReadLine());
-string diaSemana = Class02DiaSemana.GetDiaSemana(dia, mes, anyo);
-Console.WriteLine("El día de la semana es: " + diaSemana);
+//Class03ClasesNetCore.ExecClaseDateTime();
+//Class03ClasesNetCore.ExecClassChar();
+//Class03ClasesNetCore.ExecClassString();
+//Console.WriteLine("Inicio de programa");
+//Console.WriteLine("Introduzca día: ");
+//int dia = int.Parse(Console.ReadLine());
+//Console.WriteLine("Introduzca mes: ");
+//int mes = int.Parse(Console.ReadLine());
+//Console.WriteLine("Introduzca año: ");
+//int anyo = int.Parse(Console.ReadLine());
+//string diaSemana = Class02DiaSemana.GetDiaSemana(dia, mes, anyo);
+//Console.WriteLine("El día de la semana es: " + diaSemana);
 //Class01Prueba.MensajePrueba();
 //Console.WriteLine("Dame tu nombre: ")
 //string nombre = Console.ReadLine();
@@ -29,25 +55,25 @@ Console.WriteLine("El día de la semana es: " + diaSemana);
 
 
 
-int numero = 0;
-string texto = "Hola miercoles";
-//las conversiones son obligatorias
-//numero = Convert.ToInt32(texto); //esto nos va a dar error porque no se puede convertir un texto a numero
-texto = numero.ToString(); //esto si se puede convertir un numero a texto
-float numeroDecimal = 4.5f;
-numero = (int)numeroDecimal;
-if (numero >= 0)
-{
-    Console.WriteLine("Positivo");
-}else if (numero <= 0)
-{
-    Console.WriteLine("Negativo");
-}
-else { 
-    Console.WriteLine("Cero");
-}
-for (int i = 1; i <= 10; i++)
-{
-    Console.WriteLine("Valor de i: " + i);
-}
+//int numero = 0;
+//string texto = "Hola miercoles";
+////las conversiones son obligatorias
+////numero = Convert.ToInt32(texto); //esto nos va a dar error porque no se puede convertir un texto a numero
+//texto = numero.ToString(); //esto si se puede convertir un numero a texto
+//float numeroDecimal = 4.5f;
+//numero = (int)numeroDecimal;
+//if (numero >= 0)
+//{
+//    Console.WriteLine("Positivo");
+//}else if (numero <= 0)
+//{
+//    Console.WriteLine("Negativo");
+//}
+//else { 
+//    Console.WriteLine("Cero");
+//}
+//for (int i = 1; i <= 10; i++)
+//{
+//    Console.WriteLine("Valor de i: " + i);
+//}
 Console.WriteLine("Fin de programa");
