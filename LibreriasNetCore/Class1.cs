@@ -2,6 +2,6 @@
 {
     public class Class1
     {
-        Persona persona = new Persona();
+        //Persona persona = new Persona();
     }
 }

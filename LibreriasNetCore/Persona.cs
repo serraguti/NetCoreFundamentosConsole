@@ -1,5 +1,6 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.Diagnostics;
 using System.Text;
 
 namespace LibreriasNetCore
@@ -15,7 +16,46 @@ namespace LibreriasNetCore
 
     public class Persona
     {
+        public Persona()
+        {
+            Debug.WriteLine("Constructor de la clase Persona vacio");
+            this._Descripciones = new List<string>();
+            //this.Domicilio = new Direccion();
+            //this.Domicilio = new Direccion("Calle Falsa 123", "Madrid", 28080); 
+            //this.Domicilio = new Direccion("Calle Falsa 123", "Madrid");
+        }
+
         #region Propiedades
+
+        //private string _DescriptionThis;
+
+        //public string this[int index]
+        //{
+        //    get {
+        //        return this._DescriptionThis;
+        //    }
+        //    set {
+        //        Random random = new Random();
+        //        int dato = random.Next(1, 500);
+        //        this._DescriptionThis = "Descripción " + dato;
+        //    }
+        //}
+
+        private List<string> _Descripciones;
+
+        public string this[int index]
+        {
+            get
+            {
+                return this._Descripciones[index];
+            }
+            set
+            {
+                Random random = new Random();
+                int dato = random.Next(1, 500);
+                this._Descripciones.Add("Descripción " + dato);
+            }
+        }
 
         public Direccion Domicilio { get; set; }
         public Direccion DomicilioVacaciones { get; set; }

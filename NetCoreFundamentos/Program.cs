@@ -3,19 +3,34 @@ using TextCopy;
 using LibreriasNetCore;
 
 Console.WriteLine("Hello, Worldooooo!");
-Persona persona = new Persona();
-persona.Nombre = "Alumno";
-persona.Apellidos = "Net Core";
-persona.Edad = 26;
-persona.Genero = TipoGenero.Mujer;
-persona.Nacionalidad = Paises.Francia;
-persona.Genero = (TipoGenero)1;
-Console.WriteLine(persona.GetNombreCompleto());
+Empleado empleado = new Empleado();
+empleado.Nombre = "Esclavo";
 
-Console.WriteLine("Nombre: " + persona.Nombre);
-Console.WriteLine("Apellidos: " + persona.Apellidos);
-Console.WriteLine("Edad: " + persona.Edad);
-Console.WriteLine("Género: " + persona.Genero);
+//Persona persona = new Persona();
+//persona[0] = "Valor 1";
+//persona[1] = "Valor 2";
+//persona.Nombre = "Alumno";
+//persona.Apellidos = "Net Core";
+//persona.Edad = 26;
+//persona.Genero = TipoGenero.Mujer;
+//persona.Nacionalidad = Paises.Francia;
+//persona.Genero = (TipoGenero)1;
+//Console.WriteLine(persona.GetNombreCompleto());
+
+//Console.WriteLine("Nombre: " + persona.Nombre);
+//Console.WriteLine("Apellidos: " + persona.Apellidos);
+//Console.WriteLine("Edad: " + persona.Edad);
+//Console.WriteLine("Género: " + persona.Genero);
+
+////Debemos crear primero el domicilio
+////persona.Domicilio = new Direccion();
+
+//persona.Domicilio.Calle = "Calle Falsa 123";
+//persona.Domicilio.Ciudad = "Madrid";
+//persona.Domicilio.CodigoPostal = 28080;
+//Console.WriteLine("Domicilio: " + persona.Domicilio.Calle 
+//    + ", " + persona.Domicilio.Ciudad + ", " + persona.Domicilio.CodigoPostal);
+
 //Console.WriteLine("Introduzca un texto: ");
 ////string texto = Console.ReadLine();
 //string texto = ClipboardService.GetText();
