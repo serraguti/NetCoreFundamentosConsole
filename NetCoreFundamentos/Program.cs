@@ -3,8 +3,26 @@ using TextCopy;
 using LibreriasNetCore;
 
 Console.WriteLine("Hello, Worldooooo!");
-Empleado empleado = new Empleado();
-empleado.Nombre = "Esclavo";
+//Empleado empleado = new Empleado();
+//empleado.Nombre = "Becario";
+//empleado.Apellidos = "Net Core";
+Director dire = new Director();
+dire.Nombre = "Director";
+dire.Apellidos = "Net Core";
+//Console.WriteLine(empleado.GetNombreCompleto());
+//Console.WriteLine("Vacaciones empleado: " + empleado.GetDiasVacaciones());
+Console.WriteLine("--------------------------------");
+Console.WriteLine(dire.GetNombreCompleto());
+Console.WriteLine("Vacaciones director: " + dire.GetDiasVacaciones());
+
+
+//Console.WriteLine("Salario empleado: " + empleado.GetSalarioMinimo());
+//Console.WriteLine("--------------------------------");
+//Console.WriteLine(dire.GetNombreCompleto());
+//Console.WriteLine("Salario director: " + dire.GetSalarioMinimo());
+
+
+//empleado.Nombre = "Esclavo";
 
 //Persona persona = new Persona();
 //persona[0] = "Valor 1";

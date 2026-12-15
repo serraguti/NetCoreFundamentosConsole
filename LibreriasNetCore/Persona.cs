@@ -25,6 +25,13 @@ namespace LibreriasNetCore
             //this.Domicilio = new Direccion("Calle Falsa 123", "Madrid");
         }
 
+        //public Persona(string nombre, string apellidos)
+        //{
+        //    Debug.WriteLine("Constructor Persona con nombre y apellidos");
+        //    this.Nombre = nombre;
+        //    this.Apellidos = apellidos;
+        //}
+
         #region Propiedades
 
         //private string _DescriptionThis;
