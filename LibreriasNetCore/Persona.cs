@@ -17,6 +17,9 @@ namespace LibreriasNetCore
     {
         #region Propiedades
 
+        public Direccion Domicilio { get; set; }
+        public Direccion DomicilioVacaciones { get; set; }
+
         private TipoGenero _Genero;
 
         public TipoGenero Genero
